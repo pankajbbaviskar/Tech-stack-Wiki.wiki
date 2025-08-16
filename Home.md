@@ -49,6 +49,6 @@ I'm a methodical, growth-oriented developer with a passion for clarity, precisio
 
 ## 📬 Feedback & Contributions
 
-Have suggestions or want to contribute? Feel free to open an issue or reach out via [LinkedIn](https://www.linkedin.com/in/your-profile) (replace with your link).
+Have suggestions or want to contribute? Feel free to open an issue or reach out via [LinkedIn](https://www.linkedin.com/in/pankaj-baviskar-1ab79634/).
 
 Let’s build something awesome together 🚀
